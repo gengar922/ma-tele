@@ -1,8 +1,8 @@
 {
- "code": 3,
- "nom": "1.2",
+ "code": 4,
+ "nom": "1.3",
  "fichier": "MaTele.apk",
  "taille": 20938272,
- "sha256": "f5ad4c0625e9627d8d8bbf6bb270f16f15099ab4eb084a97eb0899136bf15aa3",
- "note": ""
+ "sha256": "10a96c45abdb390606db14abf36f160dd40ec8be1cead6def698340cbd2ce502",
+ "note": "le numéro de version s'affiche dans la page Aide"
 }
